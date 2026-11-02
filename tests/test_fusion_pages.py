@@ -128,8 +128,24 @@ def test_comparison_groups_share_three_cells_without_merging_controller_metrics(
                 stats = PAGES.traffic_stats(group, controller, records)
                 expected_label = {'s1': 'S1', 'fixed': '固定配时方案' if chinese else 'Fixed-time plan', 'mp': 'YOLO+MP'}[controller]
                 assert ''.join(cells[-4].itertext()) == expected_label
-                assert [cell.text for cell in cells[-3:]] == [f'{stats[name]:.2f}' for name in
+                assert [cell.text for cell in cells[-3:]] == [f'{stats[name]:.3f}' for name in
                     ('mean_wait_s_per_vehicle', 'mean_queue_vehicles', 'mean_journey_s_per_vehicle')]
+
+
+@pytest.mark.parametrize('chinese', [False, True])
+def test_town_clean_journey_preserves_difference_hidden_by_two_decimal_rounding(chinese):
+    data = json.loads((ROOT / 'results/fusion-2026-10-30.json').read_text())
+    records = json.loads((ROOT / 'results/fusion-2026-10-30-traffic.json').read_text())['records']
+    body = PAGES.render(data, chinese, records)
+    table = ET.fromstring('<root>' + body + '</root>').find('.//table')
+    journeys = [row.findall('td')[-1].text for row in table.findall('./tbody/tr')[-3:]]
+    assert journeys == ['38.215', '57.699', '38.220']
+    assert ('三位小数' if chinese else 'three decimal places') in body
+    assert ('统计显著性' if chinese else 'statistical significance') in body
+    for filename in ('README.md', 'README.zh-CN.md'):
+        published = (ROOT / filename).read_text()
+        assert '>38.215</td>' in published and '>38.220</td>' in published
+        assert '>38.22</td>' not in published
 
 
 @pytest.mark.parametrize('homepage', [

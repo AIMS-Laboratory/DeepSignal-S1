@@ -72,12 +72,12 @@ DeepSignal 模型家族的视觉决策系列 · 当前版本 **DeepSignal-S1-1.0
 <tr><th scope="col">场景</th><th scope="col">条件</th><th scope="col">案例数</th><th scope="col">控制方法</th><th scope="col">平均等待（秒/车）</th><th scope="col">平均排队长度（辆）</th><th scope="col">平均行程（秒/车）</th></tr>
 </thead>
 <tbody>
-<tr><td rowspan="3" align="center" valign="middle">9个路口独立测试</td><td rowspan="3" align="center" valign="middle">正常</td><td rowspan="3" align="center" valign="middle">72</td><td><strong>S1</strong></td><td align="right">45.82</td><td align="right">10.47</td><td align="right">107.32</td></tr>
-<tr><td>固定配时方案</td><td align="right">68.55</td><td align="right">15.52</td><td align="right">131.15</td></tr>
-<tr><td>YOLO+MP</td><td align="right">46.89</td><td align="right">10.56</td><td align="right">108.79</td></tr>
-<tr><td rowspan="3" align="center" valign="middle">标准仿真场景</td><td rowspan="3" align="center" valign="middle">正常</td><td rowspan="3" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">20.45</td><td align="right">3.56</td><td align="right">38.22</td></tr>
-<tr><td>固定配时方案</td><td align="right">40.46</td><td align="right">5.40</td><td align="right">57.70</td></tr>
-<tr><td>YOLO+MP</td><td align="right">20.22</td><td align="right">3.59</td><td align="right">38.22</td></tr>
+<tr><td rowspan="3" align="center" valign="middle">9个路口独立测试</td><td rowspan="3" align="center" valign="middle">正常</td><td rowspan="3" align="center" valign="middle">72</td><td><strong>S1</strong></td><td align="right">45.823</td><td align="right">10.473</td><td align="right">107.316</td></tr>
+<tr><td>固定配时方案</td><td align="right">68.545</td><td align="right">15.525</td><td align="right">131.149</td></tr>
+<tr><td>YOLO+MP</td><td align="right">46.890</td><td align="right">10.559</td><td align="right">108.792</td></tr>
+<tr><td rowspan="3" align="center" valign="middle">标准仿真场景</td><td rowspan="3" align="center" valign="middle">正常</td><td rowspan="3" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">20.450</td><td align="right">3.565</td><td align="right">38.215</td></tr>
+<tr><td>固定配时方案</td><td align="right">40.456</td><td align="right">5.398</td><td align="right">57.699</td></tr>
+<tr><td>YOLO+MP</td><td align="right">20.215</td><td align="right">3.586</td><td align="right">38.220</td></tr>
 </tbody>
 </table>
 
@@ -95,22 +95,22 @@ DeepSignal 模型家族的视觉决策系列 · 当前版本 **DeepSignal-S1-1.0
 <tr><th scope="col">场景</th><th scope="col">条件</th><th scope="col">案例数</th><th scope="col">控制方法</th><th scope="col">平均等待（秒/车）</th><th scope="col">平均排队长度（辆）</th><th scope="col">平均行程（秒/车）</th></tr>
 </thead>
 <tbody>
-<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">失焦σ=9</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">76.08</td><td align="right">15.79</td><td align="right">141.03</td></tr>
-<tr><td>YOLO+MP</td><td align="right">104.86</td><td align="right">31.04</td><td align="right">167.48</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">31像素运动模糊</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">67.38</td><td align="right">17.23</td><td align="right">131.57</td></tr>
-<tr><td>YOLO+MP</td><td align="right">124.59</td><td align="right">30.18</td><td align="right">188.34</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">固定偏航±15° / 俯仰±8°</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">63.68</td><td align="right">15.44</td><td align="right">129.04</td></tr>
-<tr><td>YOLO+MP</td><td align="right">87.01</td><td align="right">21.18</td><td align="right">154.36</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">动态抖动峰值5°</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">63.40</td><td align="right">16.17</td><td align="right">128.25</td></tr>
-<tr><td>YOLO+MP</td><td align="right">72.15</td><td align="right">17.91</td><td align="right">137.61</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">失焦σ=9</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">27.51</td><td align="right">4.10</td><td align="right">44.43</td></tr>
-<tr><td>YOLO+MP</td><td align="right">92.97</td><td align="right">9.75</td><td align="right">109.15</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">31像素运动模糊</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">20.28</td><td align="right">3.58</td><td align="right">38.10</td></tr>
-<tr><td>YOLO+MP</td><td align="right">111.26</td><td align="right">10.24</td><td align="right">127.71</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">固定偏航±15° / 俯仰±8°</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">19.23</td><td align="right">3.45</td><td align="right">37.11</td></tr>
-<tr><td>YOLO+MP</td><td align="right">205.09</td><td align="right">13.67</td><td align="right">217.40</td></tr>
-<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">动态抖动峰值5°</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">19.13</td><td align="right">3.32</td><td align="right">37.20</td></tr>
-<tr><td>YOLO+MP</td><td align="right">21.49</td><td align="right">3.53</td><td align="right">39.88</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">失焦σ=9</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">76.082</td><td align="right">15.795</td><td align="right">141.033</td></tr>
+<tr><td>YOLO+MP</td><td align="right">104.862</td><td align="right">31.040</td><td align="right">167.484</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">31像素运动模糊</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">67.382</td><td align="right">17.232</td><td align="right">131.573</td></tr>
+<tr><td>YOLO+MP</td><td align="right">124.591</td><td align="right">30.184</td><td align="right">188.343</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">固定偏航±15° / 俯仰±8°</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">63.681</td><td align="right">15.445</td><td align="right">129.042</td></tr>
+<tr><td>YOLO+MP</td><td align="right">87.008</td><td align="right">21.179</td><td align="right">154.362</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">9个路口独立测试</td><td rowspan="2" align="center" valign="middle">动态抖动峰值5°</td><td rowspan="2" align="center" valign="middle">9</td><td><strong>S1</strong></td><td align="right">63.398</td><td align="right">16.171</td><td align="right">128.251</td></tr>
+<tr><td>YOLO+MP</td><td align="right">72.153</td><td align="right">17.905</td><td align="right">137.608</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">失焦σ=9</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">27.511</td><td align="right">4.101</td><td align="right">44.431</td></tr>
+<tr><td>YOLO+MP</td><td align="right">92.970</td><td align="right">9.754</td><td align="right">109.153</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">31像素运动模糊</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">20.276</td><td align="right">3.581</td><td align="right">38.102</td></tr>
+<tr><td>YOLO+MP</td><td align="right">111.256</td><td align="right">10.239</td><td align="right">127.707</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">固定偏航±15° / 俯仰±8°</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">19.226</td><td align="right">3.455</td><td align="right">37.107</td></tr>
+<tr><td>YOLO+MP</td><td align="right">205.091</td><td align="right">13.668</td><td align="right">217.405</td></tr>
+<tr><td rowspan="2" align="center" valign="middle">标准仿真场景</td><td rowspan="2" align="center" valign="middle">动态抖动峰值5°</td><td rowspan="2" align="center" valign="middle">5</td><td><strong>S1</strong></td><td align="right">19.133</td><td align="right">3.321</td><td align="right">37.203</td></tr>
+<tr><td>YOLO+MP</td><td align="right">21.487</td><td align="right">3.533</td><td align="right">39.882</td></tr>
 </tbody>
 </table>
 
@@ -119,6 +119,8 @@ DeepSignal 模型家族的视觉决策系列 · 当前版本 **DeepSignal-S1-1.0
 </details>
 
 **指标说明：** 三项指标均越低越好。平均等待包括停车等待和入网等待；平均排队长度以停车车辆数计；平均行程从计划出发计时，未完成车辆计入评估截止时的已耗时。[详细指标定义](docs/traffic-metrics.md)。
+
+表格与正常视觉图表的均值统一保留三位小数，以免舍入掩盖细小差异；这不代表测量具有毫秒级精度，也不表示差异具有统计显著性。
 
 <details>
 <summary>详细结果解读与现实场景对应</summary>

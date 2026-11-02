@@ -71,7 +71,7 @@ def test_clean_bars_show_actual_means_on_shared_zero_based_axes(language):
             metric = PLOTS.METRICS[index % 3][0]
             expected = [values[(scene, "clean", c)][metric] for c in ("s1", "mp", "fixed")]
             assert [patch.get_width() for patch in ax.patches] == pytest.approx(expected)
-            assert [t.get_text() for t in ax.texts] == [f"{v:.2f}" for v in expected]
+            assert [t.get_text() for t in ax.texts] == [f"{v:.3f}" for v in expected]
             assert ax.get_xlim()[0] == 0
             assert ax.get_xlim() == fig.axes[index % 3].get_xlim()
     finally:

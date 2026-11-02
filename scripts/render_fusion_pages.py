@@ -190,7 +190,7 @@ def render(data: dict[str, Any], chinese: bool, records: list[dict[str, Any]]) -
             for index, controller in enumerate(controllers):
                 values = traffic_stats(group, controller, records)
                 label = {'s1': '<strong>S1</strong>', 'fixed': '固定配时方案' if chinese else 'Fixed-time plan', 'mp': 'YOLO+MP'}[controller]
-                cells = [f"{values[name]:.2f}" if values[name] is not None else ('未记录' if chinese else 'Not recorded')
+                cells = [f"{values[name]:.3f}" if values[name] is not None else ('未记录' if chinese else 'Not recorded')
                          for name in ('mean_wait_s_per_vehicle', 'mean_queue_vehicles', 'mean_journey_s_per_vehicle')]
                 shared = ''.join(f'<td rowspan="{len(controllers)}" align="center" valign="middle">{escape(str(value))}</td>'
                                  for value in (scene_label(group, chinese), condition, group['cases'])) if index == 0 else ''
@@ -203,9 +203,11 @@ def render(data: dict[str, Any], chinese: bool, records: list[dict[str, Any]]) -
             if key == 'normal' else 'Perturbed-view comparison of S1 and YOLO+MP across all three traffic metrics')
         lines += [f'<img width="1280" src="assets/results-fusion/{figure}-{language}.png" alt="{alt}"/>', '', '</details>', '']
     if chinese:
-        lines += ['**指标说明：** 三项指标均越低越好。平均等待包括停车等待和入网等待；平均排队长度以停车车辆数计；平均行程从计划出发计时，未完成车辆计入评估截止时的已耗时。[详细指标定义](docs/traffic-metrics.md)。']
+        lines += ['**指标说明：** 三项指标均越低越好。平均等待包括停车等待和入网等待；平均排队长度以停车车辆数计；平均行程从计划出发计时，未完成车辆计入评估截止时的已耗时。[详细指标定义](docs/traffic-metrics.md)。', '',
+                  '表格与正常视觉图表的均值统一保留三位小数，以免舍入掩盖细小差异；这不代表测量具有毫秒级精度，也不表示差异具有统计显著性。']
     else:
-        lines += ['**Metrics:** lower is better for all three. Mean wait includes stopped and insertion waiting; mean queue counts halted vehicles; journey time starts at planned departure, with unfinished vehicles contributing elapsed time at the evaluation cutoff. [Detailed definitions](docs/traffic-metrics.md).']
+        lines += ['**Metrics:** lower is better for all three. Mean wait includes stopped and insertion waiting; mean queue counts halted vehicles; journey time starts at planned departure, with unfinished vehicles contributing elapsed time at the evaluation cutoff. [Detailed definitions](docs/traffic-metrics.md).', '',
+                  'Means in the tables and clean-view charts are shown to three decimal places to preserve small differences lost to rounding; this does not imply millisecond measurement accuracy or statistical significance.']
     lines += ['', '<details>', '<summary>' + ('详细结果解读与现实场景对应' if chinese else 'Detailed interpretation and real-world context') + '</summary>', '', render_discussion(data, chinese, records), '', '</details>']
     return '\n'.join(lines)
 

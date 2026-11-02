@@ -131,7 +131,7 @@ def plot_clean(rows: dict, language: str) -> plt.Figure:
             bars = ax.barh([2, 1, 0], values, height=0.52,
                            color=[S1, MP, FIXED], zorder=3)
             for bar, value, color in zip(bars, values, (S1, INK, MUTED)):
-                ax.annotate(f"{value:.2f}", (value, bar.get_y() + bar.get_height() / 2),
+                ax.annotate(f"{value:.3f}", (value, bar.get_y() + bar.get_height() / 2),
                             xytext=(6, 0), textcoords="offset points", va="center",
                             fontsize=11, color=color, weight="bold" if color == S1 else "normal")
             ax.set_xlim(0, limit)
