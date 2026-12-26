@@ -1,5 +1,9 @@
 # 历史已发布结果 / Historical Released Results
 
+[GitHub Release v1.0.0](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.0.0) · 本页及原始数据中的 `v0.2.0` 是这份历史存档的原编号。四个附件现从 `v1.0.0` 下载，内容和对应提交均未改变。
+
+The `v0.2.0` identifiers in these records refer to the original archive. All four files are now available under [v1.0.0](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.0.0) with the same contents and source commit.
+
 **当前正式模型为融合权重DeepSignal-S1-1.0。** 当前成绩与入口见[融合评测](fusion-pilot-evaluation.md)和[融合复现](reproduction.md)。本页以下内容仅保留旧`DeepSignal-S1-1.0-candidate`南沙权重与历史Town专用权重的原始范围，不得归给融合1.0。
 
 **唯一固定对照：已经冻结的工程固定配时。正常视觉三方比较S1、工程固定配时和YOLO+MP；特殊视觉只比较S1与YOLO+MP。其他历史固定参考不再作为当前复现选项，原始材料内部归档。**

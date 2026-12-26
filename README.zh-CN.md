@@ -2,6 +2,30 @@
 
 **从路口画面直接作出交通信号决策。**
 
+<!-- S1_12_SHOWCASE:BEGIN -->
+[English](README.md) · [v1.2.0 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) · [1.0 原版文档](#deepsignal-s1-10)
+
+## DeepSignal S1 1.2
+
+**下一轮绿灯，给谁？** DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。它结合路口视频和当前信号状态，直接决定延长绿灯，还是切换到其他允许放行的方向。信号控制器负责执行安全约束。
+
+**[90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · **[16 分钟双语原速回放](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [模型介绍与结果](docs/s1-1.2/README.zh-CN.md) · [交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+
+<img width="800" src="assets/s1-1.2/transition-zh.gif" alt="08:24 至 08:33，左侧 S1 的东西向左转灯由绿转黄，经过全红清空后，南北向直行和右转放行。" />
+
+**1.2 独立仿真演示** · 同一路口，两套方案使用相同的 439 辆车发车计划。与用历史车流优化的固定配时相比，S1 在高峰结束时（11:05）**累计多过线 37 辆**。到 16:00，差距缩小到 **2 辆**，全程车均延误从 **70.1 秒降至 39.0 秒**，减少 **44.4%**。
+
+[固定配时如何选优](docs/s1-1.2/README.zh-CN.md#对照设计) · [逐秒数据](results/s1-1.2/simulation.csv) · [11:05 画面](assets/s1-1.2/peak-zh.jpg)
+
+本次公开 1.2 的演示与汇总数据，未附模型权重和推理服务。结果仅限这一次仿真，尚不能据此判断实路表现或与其他自适应系统的优劣。
+
+---
+
+## DeepSignal S1 1.0
+
+*以下保留 1.0 发布时的原文，版本标识、评测结果、模型申请和复现说明都对应 S1 1.0。*
+<!-- S1_12_SHOWCASE:END -->
+
 DeepSignal 模型家族的视觉决策系列 · 当前版本 **DeepSignal-S1-1.0**
 
 **S1 代表 System One**，强调快速、直接的视觉决策：结合路口画面与信号状态，输出合法控制动作。

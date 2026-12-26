@@ -2,6 +2,30 @@
 
 **Traffic signal decisions, directly from intersection views.**
 
+<!-- S1_12_SHOWCASE:BEGIN -->
+[简体中文](README.zh-CN.md) · [Release v1.2.0](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) · [1.0 documentation](#deepsignal-s1-10)
+
+## DeepSignal S1 1.2
+
+**Which direction gets the next green?** DeepSignal S1 1.2 is a large multimodal model trained for traffic signal control. It combines intersection video with the current signal state to decide whether to extend the green or serve another permitted movement. The signal controller enforces safety constraints.
+
+**[90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · **[16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Model overview and results](docs/s1-1.2/README.md) · [Interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+
+<img width="800" src="assets/s1-1.2/transition-en.gif" alt="From 08:24 to 08:33, east–west left turns change from green to amber on the S1 side. An all-red interval precedes the next north–south green." />
+
+**Independent 1.2 simulation demo** · One intersection, 439 scheduled vehicles. Against a fixed-time plan optimized on earlier traffic, S1 recorded **37 more stop-line crossings by 11:05**. By 16:00 the gap had narrowed to **2**. Average delay was **39.0 vs 70.1 seconds per vehicle**, down **44.4%** in this run.
+
+[How the fixed plan was chosen](docs/s1-1.2/README.md#comparison-design) · [Data by second](results/s1-1.2/simulation.csv) · [Still at 11:05](assets/s1-1.2/peak-en.jpg)
+
+This release includes the demonstration and its data. The 1.2 weights and inference service are not included. The example covers one simulated run and makes no claim about field performance or other adaptive systems.
+
+---
+
+## DeepSignal S1 1.0
+
+*Original release notes. The version label, results, model access and reproduction guide below all refer to S1 1.0.*
+<!-- S1_12_SHOWCASE:END -->
+
 The visual decision series in the DeepSignal model family · Current release **DeepSignal-S1-1.0**
 
 **S1 stands for System One**, emphasizing fast, direct visual decisions: combining intersection views and signal state to produce legal control actions.
