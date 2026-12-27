@@ -6,6 +6,8 @@
 
 DeepSignal S1 1.2 is a large multimodal model trained for traffic signal control. Many adaptive systems already use video to detect traffic. In S1, **choosing which movement to serve is itself a task the model learns**. It combines views of the approaches, changes in traffic and the current signals to choose whether to extend the green or switch to another permitted movement. The controller enforces minimum green, amber and all-red clearance rules.
 
+**[Try the interactive replay](https://huggingface.co/spaces/AIMS2025/DeepSignal-S1-Demo?lang=en)** Pick the next green, watch two recorded S1 decisions, then explore 16 minutes of crossing counts and average delay.
+
 **Standard four-way intersection** · **[Download the 90 s film with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · [Chinese edition](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4) · **[Download the 16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Offline interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
 
 **Four more junctions · 90 seconds each · Chinese and English subtitles**
