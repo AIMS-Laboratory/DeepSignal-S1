@@ -9,7 +9,16 @@
 
 **下一轮绿灯，给谁？** DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。它结合路口视频和当前信号状态，直接决定延长绿灯，还是切换到其他允许放行的方向。信号控制器负责执行安全约束。
 
-**[90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · **[16 分钟双语原速回放](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [模型介绍与结果](docs/s1-1.2/README.zh-CN.md) · [交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+**标准十字路口** · **[90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · **[16 分钟双语原速回放](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [模型介绍与结果](docs/s1-1.2/README.zh-CN.md) · [交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+
+**其他四种路口 · 每段 90 秒，含中英文字幕**
+
+- 车均延误 · [丁字路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-01-t-junction-90s-zh-en.mp4) · [信控环岛](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-02-signalized-roundabout-90s-zh-en.mp4)
+- 累计过线车辆数和累计停车时间 · [五叉路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-03-five-way-intersection-90s-zh-en.mp4) · [Y 形三叉路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-04-y-junction-90s-zh-en.mp4)
+
+每个路口的两种方案共用一份发车计划。固定配时仅用历史车流优化，本场车流未参与选优。
+
+**标准十字路口 · 16 分钟仿真结果**
 
 <img width="800" src="assets/s1-1.2/transition-zh.gif" alt="08:24 至 08:33，左侧 S1 的东西向左转灯由绿转黄，经过全红清空后，南北向直行和右转放行。" />
 

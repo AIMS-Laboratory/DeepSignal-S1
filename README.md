@@ -9,7 +9,16 @@
 
 **Which direction gets the next green?** DeepSignal S1 1.2 is a large multimodal model trained for traffic signal control. It combines intersection video with the current signal state to decide whether to extend the green or serve another permitted movement. The signal controller enforces safety constraints.
 
-**[90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · **[16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Model overview and results](docs/s1-1.2/README.md) · [Interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+**Standard four-way intersection** · **[90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · **[16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Model overview and results](docs/s1-1.2/README.md) · [Interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+
+**Four more junctions · 90 seconds each · Chinese and English subtitles**
+
+- Average delay per vehicle · [T-junction](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-01-t-junction-90s-zh-en.mp4) · [Signalized roundabout](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-02-signalized-roundabout-90s-zh-en.mp4)
+- Cumulative stop-line crossings and total stopped time · [Five-way intersection](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-03-five-way-intersection-90s-zh-en.mp4) · [Y-junction](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-04-y-junction-90s-zh-en.mp4)
+
+Both controllers use the same vehicle schedule at each junction. The fixed-time plan was optimized on historical traffic only, excluding the traffic shown in the video.
+
+**Standard four-way intersection · 16-minute simulation**
 
 <img width="800" src="assets/s1-1.2/transition-en.gif" alt="From 08:24 to 08:33, east–west left turns change from green to amber on the S1 side. An all-red interval precedes the next north–south green." />
 

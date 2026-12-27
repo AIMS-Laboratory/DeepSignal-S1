@@ -6,7 +6,16 @@
 
 DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。传统自适应信控也可以用视频检测车流。S1 的特点在于，**模型学习的任务包括决定下一步怎么放行**。它结合不同方向的路口画面、车流变化和当前信号状态，在允许的动作中选择延长绿灯，或切换到其他放行方向。信号控制器负责执行最短绿灯、黄灯和全红清空等安全约束。
 
-**[下载 90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · [英文字幕版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · **[下载 16 分钟双语原速版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [离线交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+**标准十字路口** · **[下载 90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · [英文字幕版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · **[下载 16 分钟双语原速版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [离线交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
+
+**其他四种路口 · 每段 90 秒，含中英文字幕**
+
+- 车均延误 · [丁字路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-01-t-junction-90s-zh-en.mp4) · [信控环岛](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-02-signalized-roundabout-90s-zh-en.mp4)
+- 累计过线车辆数和累计停车时间 · [五叉路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-03-five-way-intersection-90s-zh-en.mp4) · [Y 形三叉路口](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-04-y-junction-90s-zh-en.mp4)
+
+每个路口的两种方案共用一份发车计划。固定配时仅用历史车流优化，本场车流未参与选优。
+
+下文的时间、图表和数据均来自标准十字路口的 16 分钟仿真。
 
 ## 看两次绿灯
 
