@@ -8,6 +8,8 @@ DeepSignal S1 1.2 is a large multimodal model trained for traffic signal control
 
 **[Try the interactive replay](https://huggingface.co/spaces/AIMS2025/DeepSignal-S1-Demo?lang=en)** Pick the next green, watch two recorded S1 decisions, then explore 16 minutes of crossing counts and average delay.
 
+**[Five junctions in 58 seconds · YouTube Short](https://www.youtube.com/shorts/fb08_fN-iik)** Compare S1 1.2 (top) with optimized fixed timing (bottom) in synchronized CARLA simulation footage.
+
 **Watch on YouTube** · [Four-way intersection](https://youtu.be/pKZ02dfRyZc) · [T-junction](https://youtu.be/NK9HRN6eI0w) · [Signalized roundabout](https://youtu.be/6OfmdpQTgK8) · [Five-way intersection](https://youtu.be/aLVdZVtMH80) · [Y-junction](https://youtu.be/KdDKxorQ9v0) · [26-second Short](https://www.youtube.com/shorts/APoifCzqlsc)
 
 **Standard four-way intersection** · **[Download the 90 s film with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · [Chinese edition](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4) · **[Download the 16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Offline interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)

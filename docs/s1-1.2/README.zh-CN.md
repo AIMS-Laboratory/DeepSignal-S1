@@ -8,6 +8,8 @@ DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。传�
 
 **[打开互动演示](https://huggingface.co/spaces/AIMS2025/DeepSignal-S1-Demo?lang=zh)** 先选放行方向，再看 S1 的两次仿真回放。拖动 16 分钟时间轴，对比过线数和车均延误。
 
+**[五路口写实仿真合辑 · 58 秒 · YouTube](https://www.youtube.com/shorts/fb08_fN-iik)** CARLA 同机位同步回放，上方为 S1 1.2，下方为优化固定配时。
+
 **在 YouTube 观看** · [标准十字路口](https://youtu.be/pKZ02dfRyZc) · [丁字路口](https://youtu.be/NK9HRN6eI0w) · [信控环岛](https://youtu.be/6OfmdpQTgK8) · [五叉路口](https://youtu.be/aLVdZVtMH80) · [Y 形三叉路口](https://youtu.be/KdDKxorQ9v0) · [26 秒竖屏短片](https://www.youtube.com/shorts/APoifCzqlsc)
 
 **标准十字路口** · **[下载 90 秒中文版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4)** · [英文字幕版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · **[下载 16 分钟双语原速版](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [离线交互曲线](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
