@@ -11,6 +11,8 @@
 
 **[Try the interactive replay](https://huggingface.co/spaces/AIMS2025/DeepSignal-S1-Demo?lang=en)** Pick the next green, watch two recorded S1 decisions, then explore 16 minutes of crossing counts and average delay.
 
+**Watch on YouTube** · [Four-way intersection](https://youtu.be/pKZ02dfRyZc) · [T-junction](https://youtu.be/NK9HRN6eI0w) · [Signalized roundabout](https://youtu.be/6OfmdpQTgK8) · [Five-way intersection](https://youtu.be/aLVdZVtMH80) · [Y-junction](https://youtu.be/KdDKxorQ9v0) · [26-second Short](https://www.youtube.com/shorts/APoifCzqlsc)
+
 **Standard four-way intersection** · **[90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4)** · **[16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4)** · [Model overview and results](docs/s1-1.2/README.md) · [Interactive charts](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-replay.html)
 
 **Four more junctions · 90 seconds each · Chinese and English subtitles**
